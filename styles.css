@@ -1,0 +1,64 @@
+/* Place your CSS styles in this file */
+
+
+p {
+    background-color:#ffffff;
+    color: black;
+    margin: 200;
+    padding: 2%;
+   border: 5px solid #ffa455
+    
+}
+body {
+    background-color: #002d74;
+}
+
+/* Menu */
+nav {
+    background-color: #ff8820;
+    padding: 10px;
+    border-color: #39A0ED;
+    border-width: 100;
+}
+
+nav a {
+    color: #000000;
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #0400ff;
+}
+
+/* Header */
+header {
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Main content */
+main {
+    padding: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #eee;
+    text-align: center;
+    padding: 10px;
+}
+
+
+.mustangImg {
+    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+h1 {
+    color: #ff8820;
+}
